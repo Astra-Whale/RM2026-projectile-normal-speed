@@ -128,7 +128,7 @@ if __name__ == "__main__":
 
         # --- 修正：循环范围 ---
         # 
-        for launch_angle in [i * 3 for i in range(1, 31)]: 
+        for launch_angle in [i * 1 for i in range(1, 90)]: 
             
             # --- 修正：解包元组 ---
             # 函数返回 (dist, speed, angle) 三个值
